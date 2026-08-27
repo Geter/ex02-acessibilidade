@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingressos - Portal Luzes da Cidade</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo-portal">
+    <!-- Logotipo com alt modificada -->
+    <img src="../../img/logotipo.png" alt="Luzes da Cidade - seu acesso à cultura">
+    <p class="texto-apoio">Portal de eventos culturais</p>
+  </header>
+
+  <nav class="menu-portal" aria-label="Navegação principal">
+    <a href="inicio.html">Início</a>
+    <a href="ingressos.html" aria-current="page">Ingressos</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+
+  <main class="pagina">
+    <!-- Substituição da imagem por texto #1 -->
+    <h1>Tabela de preços</h1>
+
+    <p>Valores por espetáculo e por categoria de público.</p>
+
+    <!-- Tabela utilizando HTML semântico -->
+    <table class="tabela-precos">
+      <caption>Preços dos ingressos por espetáculo e público</caption>
+      <thead>
+        <tr class="linha-cabecalho">
+          <th scope="col">Espetáculo</th>
+          <th scope="col"><abbr title="Inteira">INT</abbr></th>
+          <th scope="col"><abbr title="Meia-entrada">MEI</abbr></th>
+          <th scope="col"><abbr title="Estudante">EST</abbr></th>
+          <th scope="col"><abbr title="Idoso">IDO</abbr></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Orquestra Sinfônica da Serra</th>
+          <td>R$ 60,00</td>
+          <td>R$ 30,00</td>
+          <td>R$ 24,00</td>
+          <td>R$ 30,00</td>
+        </tr>
+        <tr>
+          <th scope="row">Companhia Teatral Muda</th>
+          <td>R$ 45,00</td>
+          <td>R$ 22,50</td>
+          <td>R$ 18,00</td>
+          <td>R$ 22,50</td>
+        </tr>
+        <tr>
+          <th scope="row">Grupo Passo Livre</th>
+          <td>R$ 50,00</td>
+          <td>R$ 25,00</td>
+          <td>R$ 20,00</td>
+          <td>R$ 25,00</td>
+        </tr>
+        <tr class="linha-secao">
+          <th scope="colgroup" colspan="5">Sessões extras de dezembro</th>
+        </tr>
+        <tr>
+          <th scope="row">Orquestra Sinfônica da Serra</th>
+          <td>R$ 70,00</td>
+          <td>R$ 35,00</td>
+          <td>R$ 28,00</td>
+          <td>R$ 35,00</td>
+        </tr>
+        <tr>
+          <th scope="row">Grupo Passo Livre</th>
+          <td>R$ 58,00</td>
+          <td>R$ 29,00</td>
+          <td>R$ 23,20</td>
+          <td>R$ 29,00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- Substituição da imagem por texto #2 -->
+    <h2>Compra por telefone</h2>
+
+    <!-- Substituição da imagem por texto #3 -->
+    <p class="telefone-contato">Central de vendas: (12) 3668-9620</p>
+
+    <p class="texto-apoio">Atendimento de segunda a sexta, das 9h às 18h.</p>
+
+    <!-- Substituição da div por um botão nativo, acessível através do teclado -->
+    <button type="button" class="botao-falso" onclick="alert('Reserva iniciada.');">Reservar ingresso</button>
+  </main>
+
+  <footer class="rodape-portal">
+    <p>Luzes da Cidade, portal fictício criado para fins didáticos.</p>
+  </footer>
+
+  <!-- Integração do VLibras -->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+</body>
+</html>
