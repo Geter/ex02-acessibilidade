@@ -1,0 +1,178 @@
+/* Estilo do portal Luzes da Cidade */
+
+.pagina {
+    padding: 18px 24px 30px 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #333333;
+}
+
+.topo-portal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 3px solid #0f3c78;
+    padding-bottom: 12px;
+}
+
+/* Foco visível garantido para navegação por teclado */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 3px solid #0f3c78;
+    outline-offset: 2px;
+}
+
+.menu-portal {
+    background: #0f3c78;
+    padding: 8px 12px;
+    margin-top: 12px;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+/* Cores alteradas para garantir contraste mínimo */
+.menu-portal a {
+    color: #ffffff;
+    text-decoration: underline;
+    font-size: 14px;
+    padding: 4px 6px;
+}
+
+.faixa-destaque {
+    background: #f5f7fa;
+    padding: 14px 16px;
+    margin-top: 16px;
+}
+
+.texto-apoio {
+    color: #595959;
+    font-size: 14px;
+}
+
+.grade-eventos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 16px;
+}
+
+.cartao-evento {
+    width: 300px;
+    border: 1px solid #dde3ea;
+    padding: 12px;
+}
+
+.cartao-evento img {
+    width: 100%;
+    height: auto;
+}
+
+.bolinha {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    vertical-align: middle;
+}
+
+.bolinha.disponivel {
+    background: #2e9e57;
+}
+
+.bolinha.esgotado {
+    background: #cc2b2b;
+}
+
+.titulo-falso {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0f3c78;
+    margin: 22px 0 10px 0;
+}
+
+/* Ajustando o botão (agora nativo) */
+button.botao-falso,
+.botao-falso {
+    display: inline-block;
+    background: #0f3c78;
+    color: #ffffff;
+    padding: 9px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    user-select: none;
+    border: none;
+    font-family: inherit;
+}
+
+.tabela-precos {
+    border-collapse: collapse;
+    margin-top: 12px;
+    width: 100%;
+    max-width: 720px;
+}
+
+.tabela-precos caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.tabela-precos td,
+.tabela-precos th {
+    border: 1px solid #cfd6df;
+    padding: 8px 10px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.linha-cabecalho th {
+    background: #e8edf3;
+    font-weight: bold;
+}
+
+.linha-secao th {
+    background: #f5f7fa;
+    font-weight: bold;
+}
+
+.formulario {
+    max-width: 620px;
+    margin-top: 12px;
+}
+
+.formulario input[type="text"],
+.formulario input[type="email"],
+.formulario textarea,
+.formulario select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #b9c2cd;
+    font-size: 14px;
+    font-family: inherit;
+    margin-bottom: 14px;
+    box-sizing: border-box;
+}
+
+.grupo-opcoes {
+    margin-bottom: 14px;
+}
+
+.erro {
+    color: #cc2b2b;
+    font-size: 14px;
+}
+
+/* Cor do rodapé ajustada para contraste correto */
+.rodape-portal {
+    margin-top: 26px;
+    border-top: 1px solid #dde3ea;
+    padding-top: 12px;
+    font-size: 13px;
+    color: #595959;
+}
