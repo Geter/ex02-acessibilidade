@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Ingressos | Luzes da Cidade</title>
+		<link rel="stylesheet" href="css/estilo.css">
+		<script>
+    const botaoLeitor = document.getElementById("ler-pagina");
+
+    botaoLeitor.addEventListener("click", function () {
+
+        if (speechSynthesis.speaking) {
+            speechSynthesis.cancel();
+            botaoLeitor.textContent = "Ler página";
+            return;
+        }
+
+        const conteudo = document.getElementById("conteudo");
+
+        const texto = conteudo.innerText;
+
+        const fala = new SpeechSynthesisUtterance(texto);
+
+        fala.lang = "pt-BR";
+        fala.rate = 1;
+        fala.pitch = 1;
+
+        fala.onstart = function () {
+            botaoLeitor.textContent = "⏹ Parar leitura";
+        };
+
+        fala.onend = function () {
+            botaoLeitor.textContent = "Ler página";
+        };
+
+        fala.onerror = function () {
+            botaoLeitor.textContent = "Ler página";
+        };
+
+        speechSynthesis.cancel();
+        speechSynthesis.speak(fala);
+
+    });
+
+		</script>
+	</head>
+	<body>
+		
+		<!-- Link para pular diretamente ao conteúdo principal -->
+		<a class="skip-link" href="#conteudo">
+			Pular para o conteúdo principal
+		</a>
+		<div class="pagina">
+			
+			<!-- Cabeçalho -->
+			<header class="topo-portal">
+				<img src="../Beatriz-Silva/img/logotipo.png" alt="Logotipo Luzes da Cidade">
+				<p class="texto-apoio">
+					Portal de eventos culturais
+				</p>
+			</header>
+			
+			<!-- Navegação principal -->
+			<nav class="menu-portal" aria-label="Navegação principal">
+				<a href="inicio.html" aria-label="Ir para a página inicial">
+					Início
+				</a>
+				<a href="ingressos.html" aria-current="page">
+					Ingressos
+				</a>
+				<a href="contato.html">
+					Contato
+				</a>
+			</nav>
+			
+			<!-- Conteúdo principal -->
+			<main id="conteudo">
+				<h1 class="titulo-pagina">
+					Preços dos ingressos
+				</h1>
+				<p>
+					Valores por espetáculo e por categoria de público.
+				</p>
+				
+				<!-- Tabela de preços -->
+				<table class="tabela-precos">
+					<caption>
+						Preços dos ingressos por espetáculo e categoria de público
+					</caption>
+					<thead>
+						<tr class="linha-cabecalho">
+							<th scope="col">
+								Espetáculo
+							</th>
+							<th scope="col">
+								<abbr title="Inteira">INT</abbr>
+							</th>
+							<th scope="col">
+								<abbr title="Meia-entrada">MEI</abbr>
+							</th>
+							<th scope="col">
+								<abbr title="Estudante">EST</abbr>
+							</th>
+							<th scope="col">
+								<abbr title="Idoso">IDO</abbr>
+							</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row">
+								Orquestra Sinfônica da Serra
+							</th>
+							<td>R$ 60,00</td>
+							<td>R$ 30,00</td>
+							<td>R$ 24,00</td>
+							<td>R$ 30,00</td>
+						</tr>
+						<tr>
+							<th scope="row">
+								Companhia Teatral Muda
+							</th>
+							<td>R$ 45,00</td>
+							<td>R$ 22,50</td>
+							<td>R$ 18,00</td>
+							<td>R$ 22,50</td>
+						</tr>
+						<tr>
+							<th scope="row">
+								Grupo Passo Livre
+							</th>
+							<td>R$ 50,00</td>
+							<td>R$ 25,00</td>
+							<td>R$ 20,00</td>
+							<td>R$ 25,00</td>
+						</tr>
+						
+						<!-- Separação entre os grupos de sessões -->
+						<tr class="linha-secao">
+							<th colspan="5" scope="colgroup">
+								Sessões extras de dezembro
+							</th>
+						</tr>
+						<tr>
+							<th scope="row">
+								Orquestra Sinfônica da Serra
+							</th>
+							<td>R$ 70,00</td>
+							<td>R$ 35,00</td>
+							<td>R$ 28,00</td>
+							<td>R$ 35,00</td>
+						</tr>
+						<tr>
+							<th scope="row">
+								Grupo Passo Livre
+							</th>
+							<td>R$ 58,00</td>
+							<td>R$ 29,00</td>
+							<td>R$ 23,20</td>
+							<td>R$ 29,00</td>
+						</tr>
+					</tbody>
+				</table>
+				
+				<!-- Informações de compra -->
+				<section aria-labelledby="compra-telefone">
+					<h2 id="compra-telefone" class="titulo-falso">
+						Compra por telefone
+					</h2>
+					<p>
+						Telefone para atendimento e reserva de ingressos:
+						<strong>(12) 3668-9620</strong>
+					</p>
+					<p class="texto-apoio">
+						Atendimento de segunda a sexta, das 9h às 18h.
+					</p>
+					<button type="button" class="botao-falso" onclick="alert('Reserva iniciada.');">
+						Reservar ingresso
+					</button>
+				</section>
+				<br>
+				<section>
+					<button type="button" class="botao-leitor" id="ler-pagina" aria-label="Ler o conteúdo da página em voz alta">
+						Ler página
+					</button>
+				</section>
+			</main>
+			
+			<!-- Rodapé -->
+			<footer class="rodape-portal">
+				<p>
+					Luzes da Cidade, portal fictício criado para fins didáticos.
+				</p>
+			</footer>
+		</div>
+		
+		<!-- VLibras: recurso de acessibilidade em Libras -->
+		<div vw="" class="enabled">
+			<div vw-access-button="" class="active" aria-label="Abrir o tradutor VLibras"></div>
+			<div vw-plugin-wrapper="">
+				<div class="vw-plugin-top-wrapper"></div>
+			</div>
+		</div>
+		<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+		<script>
+
+        new window.VLibras.Widget(
+            'https://vlibras.gov.br/app'
+        );
+    
+		</script>
+	</body>
+</html>
