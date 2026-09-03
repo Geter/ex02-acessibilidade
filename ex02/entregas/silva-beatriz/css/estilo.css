@@ -1,0 +1,222 @@
+
+
+.pagina {
+    padding: 18px 24px 30px 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #333333;
+}
+
+.topo-portal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 3px solid #0f3c78;
+    padding-bottom: 12px;
+}
+
+.skip-link {
+    position: absolute;
+    left: 8px;
+    top: -100px;
+    z-index: 10000;
+    background: #ffffff;
+    color: #0f3c78;
+    border: 2px solid #0f3c78;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+
+.skip-link:focus {
+    top: 8px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #111111;
+    outline-offset: 3px;
+}
+
+.menu-portal {
+    margin-top: 20px;
+    padding: 11px 13px;
+    background: #0f3c78;
+    color: #ffffff;
+    border-top: 3px solid #082b58;
+    border-radius: 7px;
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+    box-shadow: 0 3px 10px rgba(15, 60, 120, 0.12);
+}
+
+.menu-portal a {
+    display: inline-block;
+    color: #ffffff;
+    background: transparent;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 7px 11px;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    border: 2px solid transparent;
+    border-radius: 5px;
+}
+
+.menu-portal a:hover {
+    background: #082b58;
+    text-decoration-thickness: 2px;
+}
+
+.menu-portal a:focus-visible {
+    background: #082b58;
+    outline: 3px solid #ffffff;
+    outline-offset: 2px;
+    text-decoration-thickness: 2px;
+}
+
+.texto-apoio {
+    color: #4b5563;
+    font-size: 14px;
+}
+
+.titulo-pagina {
+    margin: 16px 0 0;
+}
+
+.titulo-pagina img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.titulo-falso {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0f3c78;
+    margin: 22px 0 10px 0;
+}
+
+.tabela-precos {
+    border-collapse: collapse;
+    margin-top: 12px;
+    width: 100%;
+    max-width: 720px;
+}
+
+.tabela-precos caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.tabela-precos th,
+.tabela-precos td {
+    border: 1px solid #cfd6df;
+    padding: 8px 10px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.tabela-precos .linha-cabecalho th {
+    background: #e8edf3;
+    font-weight: bold;
+}
+
+.tabela-precos .linha-secao th {
+    background: #f5f7fa;
+    font-weight: bold;
+}
+
+.tabela-precos abbr {
+    text-decoration: underline dotted;
+    text-underline-offset: 2px;
+}
+
+.botao-falso {
+    display: inline-block;
+    background: #0f3c78;
+    color: #ffffff;
+    border: 2px solid #0f3c78;
+    padding: 9px 18px;
+    font-size: 15px;
+    font-family: inherit;
+    font-style: bold;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 5px;
+    border-top: 3px solid #082b58;
+}
+
+.botao-falso:hover,
+.botao-falso:focus-visible {
+    background: #082b58;
+    border-color: #082b58;
+}
+
+.rodape-portal {
+    margin-top: 32px;
+    padding: 20px 24px;
+    background: #0f3c78;
+    color: #ffffff;
+    border-top: 3px solid #082b58;
+    border-radius: 7px;
+    font-size: 15px;
+    line-height: 1.5;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(15, 60, 120, 0.12);
+}
+
+.rodape-portal p {
+    margin: 0;
+}
+
+.rodape-portal a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.rodape-portal a:hover {
+    text-decoration-thickness: 2px;
+}
+
+.rodape-portal a:focus-visible {
+    outline: 3px solid #ffffff;
+    outline-offset: 3px;
+}
+.botao-leitor {
+    display: inline-block;
+
+    background: #0f3c78;
+    color: #ffffff;
+
+    border: 2px solid #0f3c78;
+    border-radius: 5px;
+
+    padding: 9px 18px;
+
+    font-size: 15px;
+    font-family: inherit;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.botao-leitor:hover {
+    background: #082b58;
+    border-color: #082b58;
+}
+
+.botao-leitor:focus-visible {
+    background: #082b58;
+
+    outline: 3px solid #0f3c78;
+    outline-offset: 3px;
+}
